@@ -1,0 +1,302 @@
+ :root {
+            --primary: #6f42c1;
+            --secondary: #0dcaf0;
+            --dark: #121212;
+            --darker: #0a0a0a;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --dark-gray: #343a40;
+
+        }
+        .feature-box > h5{
+            color: var(--light);
+        }
+        .a16{
+            width: 100%;
+        }
+        .a17{
+            text-decoration: none;
+            color: var(--primary);
+        }
+        .a17:hover{
+            margin-left: 10px;
+        }
+        .a18{
+            color: var(--gray);
+        }
+        body {
+            background-color: var(--gray);
+            color: var(--dark);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+       
+        
+        /* Navigation */
+        .navbar {
+            background-color: var(--darker) !important;
+            border-bottom: 1px solid var(--dark-gray);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--secondary) !important;
+            font-size: 1.5rem;
+        }
+        
+        .nav-link {
+            color: var(--light) !important;
+            transition: color 0.3s;
+            font-weight: 500;
+            margin: 0 5px;
+            border-radius: 5px;
+        }
+        
+        .nav-link:hover {
+            color: var(--secondary) !important;
+            background-color: rgba(13, 202, 240, 0.1);
+        }
+        
+        .nav-link.active {
+            background-color: var(--primary);
+            color: white !important;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+            background-image: url(https://media.licdn.com/dms/image/v2/C4E12AQHJPXmJCgta1A/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1542358004198?e=2147483647&v=beta&t=MHgWbid5GsAmeYFg5IkqwmGz8DahX7CUOmdcZJC7dl0);
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding-bottom:100px ;
+        }
+        .a14{
+            text-align: center;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmaa-UkDaSZtL-rUHHWy1VH9N9qcistol3lg&s);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .hero h1 {
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: var(--gray);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            padding: 10px 25px;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+        
+        .btn-primary:hover {
+            background-color: #5a32a3;
+            border-color: #5a32a3;
+        }
+        
+        /* Section Titles */
+        .section-title {
+            position: relative;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .section-title::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .section-body{
+            text-align: center;
+                }
+        
+        /* Cards */
+        .card {
+            background-color: var(--darker);
+            border: 1px solid var(--dark-gray);
+            transition: transform 0.3s;
+            height: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-title {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        
+        .course-icon {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        /* Tabs */
+        .nav-tabs {
+            border-bottom: 1px solid var(--dark-gray);
+            margin-bottom: 30px;
+        }
+        
+        .nav-tabs .nav-link {
+            color: var(--light);
+            background-color: transparent;
+            border: 1px solid transparent;
+            border-radius: 5px 5px 0 0;
+        }
+        
+        .nav-tabs .nav-link:hover {
+            border-color: var(--dark-gray);
+        }
+        
+        .nav-tabs .nav-link.active {
+            background-color: var(--darker);
+            border-color: var(--dark-gray) var(--dark-gray) var(--darker);
+            color: var(--secondary);
+        }
+        
+        .tab-content {
+            padding: 20px;
+            background-color: var(--darker);
+            border: 1px solid var(--dark-gray);
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+        }
+        
+        /* Features */
+        .feature-box {
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px;
+            background-color: var(--darker);
+            border: 1px solid var(--dark-gray);
+            transition: all 0.3s;
+            height: 100%;
+        }
+        
+        .feature-box:hover {
+            border-color: var(--primary);
+        }
+        
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+        
+        /* Testimonials */
+        .testimonial-card {
+            background-color: var(--darker);
+            border: 1px solid var(--dark-gray);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .testimonial-author img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--darker);
+            border-top: 1px solid var(--dark-gray);
+            padding: 40px 0 20px;
+        }
+        
+        .footer-heading {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background-color: var(--dark-gray);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            margin-right: 8px;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--primary);
+        }
+        
+        .copyright {
+            border-top: 1px solid var(--dark-gray);
+            padding-top: 15px;
+            margin-top: 30px;
+            text-align: center;
+            color: var(--gray);
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }

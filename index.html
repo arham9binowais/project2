@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontEnd Development - Computer course</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a href="" class="navbar-brand">FrontEnd DEV.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link  active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Course</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h1>Welcome to FrontEnd Development Course</h1>
+                    <p>Learn the latest technologies in web development and build stunning websites.</p>
+                    <a href="#courses" class="btn btn-primary">Explore Course</a>
+                </div>
+            </div>
+    </section>
+    <section class="py-5" id="courses">
+        <div class="container">
+            <h2 class="section-title">Frontend Development Course</h2>
+            <p class="section-body">It include HTML, CSS, Javascript & Bootstrap</p>
+        </div>
+        <ul class="nav navbar ps-5 pe-5 nav-tabs navbar-dark" id="coursesTab" role="tablist" data-bs-theme="dark">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="html-tab" data-bs-toggle="tab" data-bs-target="#html" type="button" role="tab">HTML & CSS</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="js-tab" data-bs-toggle="tab" data-bs-target="#js" type="button" role="tab">JavaScript</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="react-tab" data-bs-toggle="tab" data-bs-target="#bootstrap" type="button" role="tab">Bootstrap</button>
+                </li>
+            </ul>
+            <div class="tab-content text-secondary a14" id="coursesTabContent">
+                <div class="tab-pane fade show active" id="html" role="tabpanel">
+                    <h3>HTML & CSS Fundamentals</h3>
+                    <p>Learn the building blocks of web development. Create beautiful, responsive websites with HTML5 and CSS3.</p>
+                        <div class="row mt-4">
+                            <h5>What you'll learn:</h5>
+                            <ol>
+                                <li>HTML5 semantic elements</li>
+                                <li>CSS styling and layouts</li>
+                                <li>Responsive design principles</li>
+                                <li>Flexbox and CSS Grid</li>
+                            </ol>
+                        </div>
+                    <a href="#" class="btn btn-primary mt-3">Enroll Now</a>
+                </div>
+                <div class="tab-pane fade" id="js" role="tabpanel">
+                    <h3>JavaScript Basics</h3>
+                    <p>Add interactivity to your websites with JavaScript. Learn the fundamentals of programming and DOM manipulation.</p>
+                        <div class="row mt-4">
+                            <h5>What you'll learn:</h5>
+                            <ol>
+                                <li>JavaScript syntax and basics</li>
+                                <li>DOM manipulation</li>
+                                <li>Event handling</li>
+                                <li>Basic operaters and calculations</li>
+                            </ol>   
+                        </div>
+                    <a href="#" class="btn btn-primary mt-3">Enroll Now</a>
+                </div>
+                <div class="tab-pane fade" id="bootstrap" role="tabpanel">
+                    <h3>Bootstrap for Beginners</h3>
+                    <p>Build modern web applications with Bootstrap. To Develop a Responsive Website.</p>
+                        <div class="row mt-4">
+                            <h5>What you'll learn:</h5>
+                            <ol>
+                                <li>Bootstrap cdn links</li>
+                                <li>Bootstrap Basic properties like(color, background, margin, padding, width and height)</li>
+                                <li>Bootstrap properties for any element(table, navbar, footer, main & section)</li>
+                                <li>Bootstrap flex and grid</li>
+                            </ol>
+                        </div>
+                    <a href="#" class="btn btn-primary mt-3">Enroll Now</a>
+                </div>
+            </div>
+    </section>
+    <section id="features" class="py-5 bg-darker">
+        <div class="container">
+            <h2 class="section-title">Fast learning strategies</h2>
+             <div class="row container bg-dark a16 m-1 p-5 text-secondary g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class=" feature-box">
+                        <h5>Take Lessons</h5>
+                        <p>Learn from industry experts with real-world experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box">
+                       <h5>Practice Code You Learn</h5>
+                        <p>Build real websites and layouts as you learn.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box">
+                        <h5>Self Learning</h5>
+                        <p>Learn at your own speed with lifetime access.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box">
+                        <h5>Community Support</h5>
+                        <p>Get help from instructors and fellow learners.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="footer-heading">FrontEnd DEV.</h5>
+                    <p class="a18">Your go-to platform for mastering FrontEnd Development.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="footer-link a17" href="#home">Home</a></li>
+                        <li><a class="footer-link a17" href="#courses">Course</a></li>
+                        <li><a class="footer-link a17" href="#features">Features</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-heading">Courses</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="a17 footer-link" href="#html">HTML & CSS</a></li>
+                        <li><a class="a17 footer-link" href="#js">JavaScript</a></li>
+                        <li><a class="a17 footer-link" href="#bootstrap">Bootstrap</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 FrontEnd Development. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</html>
